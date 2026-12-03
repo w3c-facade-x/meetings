@@ -10,5 +10,5 @@ Date: [Monday, December 7, h 15:00 (CET)](https://everytimezone.com/s/bdfa1ab4)
 - A logo for the Community Group
 - AOB
 
-[Link to join the meeting (TBD)]()
+[Link to join the meeting](https://teams.microsoft.com/meet/326570009614327?p=749l5ZirHN37RslI5p)
 [Timezone](https://everytimezone.com/s/bdfa1ab4)
