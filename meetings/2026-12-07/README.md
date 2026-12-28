@@ -118,21 +118,6 @@ No other business was raised.
 
 ---
 
-## Actions
-
-| Who | Action |
-|-----|--------|
-| Ilaria | Share the slides of the talk with Enrico |
-| Ilaria | Join the Community Group on the W3C website |
-| Ilaria | Share the robotics demo video and sample knowledge graphs recorded at different points in time |
-| Ilaria | Tell her colleague working on AI and health about the approach |
-| Enrico, Ilaria | Continue the conversation on the open book/course, starting from the ISWC tutorial material |
-| Enrico, Ilaria | Discuss offline the robotics scenario as a stress test, and possibly a challenge, for Facade-X engines |
-| Enrico, Luigi | Prepare logo proposals and start a thread on the mailing list |
-| Enrico, Luigi | Look for a presenter for the January meeting |
-
----
-
 ## Next meeting
 
-The next meeting will be on **Monday, 11 January 2027**. There is no invited presenter yet.
+The next meeting will be on **Monday, 11 January 2027**.
